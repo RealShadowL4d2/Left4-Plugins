@@ -1,39 +1,49 @@
 # 🧟‍♂️ RealShadowL4d2
 
-Hola 👋 Soy RealShadowL4d2.
+Hola 👋 Soy **RealShadowL4d2**.
 
-Este GitHub es principalmente para mis cosas de **Left 4 Dead 2**. Me gusta probar plugins, modificar algunas mecánicas del juego y aprender poco a poco **SourceMod y SourcePawn**.
+Este perfil está dedicado principalmente a mis proyectos de **Left 4 Dead 2**. Me gusta crear y probar plugins, modificar mecánicas del juego y seguir aprendiendo **SourceMod y SourcePawn**.
+
+---
 
 ## 📌 Mis proyectos
 
-### 🧟 Left4-Plugins
+### 🧟 [Left4-Plugins](https://github.com/RealShadowL4d2/Left4-Plugins)
 
-Aquí voy subiendo los plugins y pruebas que voy haciendo para L4D2.
+Repositorio donde voy subiendo los plugins y pruebas que desarrollo para servidores de **L4D2**.
 
-Algunos proyectos pueden estar en desarrollo o tener cambios pendientes. La mayoría los hago para probar ideas y ver cómo funcionan en el servidor.
+Algunos proyectos pueden estar en fase experimental o tener cambios pendientes, ya que la mayoría nacen para probar nuevas ideas directamente en el servidor.
+
+---
 
 ## 🎮 ¿Qué encontrarás aquí?
 
-- Plugins para Left 4 Dead 2.
-- Experimentos con SourceMod y SourcePawn.
-- Bosses y nuevas mecánicas.
-- Sistemas de recompensas.
-- Modificaciones para las partidas.
-- Pruebas y versiones en desarrollo.
+* Plugins personalizados para **Left 4 Dead 2**.
+* Experimentos con **SourceMod** y **SourcePawn**.
+* Bosses personalizados y nuevas mecánicas.
+* Sistemas de rangos y recompensas.
+* Modificaciones y ajustes para las partidas.
+* Versiones en desarrollo y pruebas de concepto.
+
+---
 
 ## 🔧 Sobre los proyectos
-````
-No soy un programador profesional. Todavía estoy aprendiendo y muchas cosas las voy haciendo mediante prueba y error.
-````
-````
-Si algo tiene errores o puede mejorarse, probablemente iré actualizándolo con el tiempo.
-````
+
+> No soy un programador profesional; sigo aprendiendo día a día mediante práctica y prueba y error.
+>
+> Si algún plugin presenta errores o puede optimizarse, lo iré actualizando con el tiempo.
+
+---
 
 ## 📬 Contacto
+
 <details>
-<summary><b>INFO</b></summary>
-**Steam:**  [Real Shadow]
-**Discord:** [https://discord.gg/stczb58fh]
-**GitHub:** [https://github.com/RealShadowL4d2/Left4-Plugins]
-**Youtube:** [https://youtube.com/@realshadowl4d2]
-<details>
+<summary><b>Ver información de contacto</b></summary>
+<br>
+
+* **Steam:** Real Shadow
+* **Discord:** [Unirse al servidor](https://discord.gg/stczb58fh)
+* **GitHub:** [Left4-Plugins](https://github.com/RealShadowL4d2/Left4-Plugins)
+* **YouTube:** [@realshadowl4d2](https://youtube.com/@realshadowl4d2)
+
+</details>
