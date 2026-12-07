@@ -42,7 +42,7 @@ Algunos proyectos pueden estar en fase experimental o tener cambios pendientes, 
 <br>
 
 * **Steam:** Real Shadow
-* **Discord:** [Unirse al servidor](https://discord.gg/stczb58fh)
+* **Discord:** [Zona Coop](https://discord.gg/stczb58fh)
 * **GitHub:** [Left4-Plugins](https://github.com/RealShadowL4d2/Left4-Plugins)
 * **YouTube:** [@realshadowl4d2](https://youtube.com/@realshadowl4d2)
 
