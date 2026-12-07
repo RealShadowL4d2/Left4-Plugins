@@ -8,7 +8,7 @@ Este perfil está dedicado principalmente a mis proyectos de **Left 4 Dead 2**. 
 
 ## 📌 Mis proyectos
 
-### 🧟 [Left4-Plugins](https://github.com/RealShadowL4d2/Left4-Plugins)
+### 🧟 [Private-L4d2]([https://github.com/RealShadowL4d2/Left4-Plugins](https://github.com/RealShadowL4d2/Private-l4d2/tree/main#sobre-m%C3%AD--about-me))
 
 Repositorio donde voy subiendo los plugins y pruebas que desarrollo para local o escucha de **L4D2**.
 
@@ -43,7 +43,7 @@ Algunos proyectos pueden estar en fase experimental o tener cambios pendientes, 
 
 * **Steam:** [Real Shadow](https://steamcommunity.com/id/Shadow-L4d2/)
 * **Discord:** [Zona Coop](https://discord.gg/stczb58fh)
-* **GitHub:** [Left4-Plugins](https://github.com/RealShadowL4d2/Left4-Plugins)
+* **GitHub:** [Private-l4d2](https://github.com/RealShadowL4d2/Private-l4d2/tree/main#sobre-m%C3%AD--about-me)
 * **YouTube:** [@realshadowl4d2](https://youtube.com/@realshadowl4d2)
 
 </details>
