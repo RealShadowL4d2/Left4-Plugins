@@ -10,9 +10,9 @@ Este perfil está dedicado principalmente a mis proyectos de **Left 4 Dead 2**. 
 
 ### 🧟 [Left4-Plugins](https://github.com/RealShadowL4d2/Left4-Plugins)
 
-Repositorio donde voy subiendo los plugins y pruebas que desarrollo para servidores de **L4D2**.
+Repositorio donde voy subiendo los plugins y pruebas que desarrollo para local o escucha de **L4D2**.
 
-Algunos proyectos pueden estar en fase experimental o tener cambios pendientes, ya que la mayoría nacen para probar nuevas ideas directamente en el servidor.
+Algunos proyectos pueden estar en fase experimental o tener cambios pendientes, ya que la mayoría nacen para probar nuevas ideas directamente en el local o escucha.
 
 ---
 
@@ -29,7 +29,7 @@ Algunos proyectos pueden estar en fase experimental o tener cambios pendientes, 
 
 ## 🔧 Sobre los proyectos
 
-> No soy un programador profesional; sigo aprendiendo día a día mediante práctica y prueba y error.
+> No soy un programador profesional; sigo aprendiendo día a día mediante práctica y enseñanza y hago prueba y corrigo error.
 >
 > Si algún plugin presenta errores o puede optimizarse, lo iré actualizando con el tiempo.
 
