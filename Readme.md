@@ -41,8 +41,7 @@ Algunos proyectos pueden estar en fase experimental o tener cambios pendientes, 
 <summary><b>Ver información de contacto</b></summary>
 <br>
 
-* **Steam:** [Real Shadow]
-(https://steamcommunity.com/id/Shadow-L4d2/)
+* **Steam:** [Real Shadow](https://steamcommunity.com/id/Shadow-L4d2/)
 * **Discord:** [Zona Coop](https://discord.gg/stczb58fh)
 * **GitHub:** [Left4-Plugins](https://github.com/RealShadowL4d2/Left4-Plugins)
 * **YouTube:** [@realshadowl4d2](https://youtube.com/@realshadowl4d2)
