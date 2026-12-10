@@ -1,49 +1,48 @@
-# 🧟‍♂️ RealShadowL4d2
+# Left4-Plugins
 
-Hola 👋 Soy **RealShadowL4d2**.
-
-Este perfil está dedicado principalmente a mis proyectos de **Left 4 Dead 2**. Me gusta crear y probar plugins, modificar mecánicas del juego y seguir aprendiendo **SourceMod y SourcePawn**.
+Colección de plugins en **SourceMod / SourcePawn** y configuraciones para **Left 4 Dead 2**, desarrollados por **RealShadowL4d2** para servidores locales, escucha (*listen server*) y dedicados.
 
 ---
 
-## 📌 Mis proyectos
+## 📦 Contenido del repositorio
 
-### 🧟 [Private-L4d2]([https://github.com/RealShadowL4d2/Left4-Plugins](https://github.com/RealShadowL4d2/Private-l4d2/tree/main#sobre-m%C3%AD--about-me))
+### Plugins de SourceMod
+- **Autobhop**
+- **L4D2 EPIC KILL REWARDS**
+- **L4D2 Elevator Teleporte Fix**
+- **L4D2 Items Pass**
+- **L4D2 NextCamPaign**
+- **L4d2 Witch Boss**
 
-Repositorio donde voy subiendo los plugins y pruebas que desarrollo para local o escucha de **L4D2**.
-
-Algunos proyectos pueden estar en fase experimental o tener cambios pendientes, ya que la mayoría nacen para probar nuevas ideas directamente en el local o escucha.
-
----
-
-## 🎮 ¿Qué encontrarás aquí?
-
-* Plugins personalizados para **Left 4 Dead 2**.
-* Experimentos con **SourceMod** y **SourcePawn**.
-* Bosses personalizados y nuevas mecánicas.
-* Sistemas de rangos y recompensas.
-* Modificaciones y ajustes para las partidas.
-* Versiones en desarrollo y pruebas de concepto.
+### Configuración incluida (`autoexec.cfg`)
+El archivo `autoexec.cfg` incluye ajustes listos para usar:
+- **Mira fija**: `cl_crosshair_dynamic 0` para mantener la mira estática.
+- **Modo limpio con la tecla `z`**: alterna la visibilidad del arma en pantalla (`r_drawviewmodel`) y del HUD (`cl_drawhud`) mediante el alias `modo_limpio`.
+- **Configuración de FastDL**: habilita las descargas del servidor (`sv_allowdownload 1`, `sv_allowupload 1`, `sv_consistency 0`) apuntando a la URL de FastDL.
 
 ---
 
-## 🔧 Sobre los proyectos
+## 🌐 URL de FastDL
 
-> No soy un programador profesional; sigo aprendiendo día a día mediante práctica y enseñanza y hago prueba y corrigo error.
->
-> Si algún plugin presenta errores o puede optimizarse, lo iré actualizando con el tiempo.
+```text
+https://realshadowl4d2.github.io/l4d2-fastdl/fastdl/
+```
 
 ---
 
-## 📬 Contacto
+## 🛠️ Instalación rápida
 
-<details>
-<summary><b>Ver información de contacto</b></summary>
-<br>
+1. **Plugins de SourceMod**
+   - Asegúrate de tener instalados **MetaMod:Source** y **SourceMod** en tu servidor/juego.
+   - Copia los archivos `.smx` (y los archivos adicionales que requiera cada plugin) dentro de:
+     ```text
+     left4dead2/addons/sourcemod/plugins/
+     ```
+   - Reinicia el servidor o cambia de mapa para cargar los plugins.
 
-* **Steam:** [Real Shadow](https://steamcommunity.com/id/Shadow-L4d2/)
-* **Discord:** [Zona Coop](https://discord.gg/stczb58fh)
-* **GitHub:** [Private-l4d2](https://github.com/RealShadowL4d2/Private-l4d2/tree/main#sobre-m%C3%AD--about-me)
-* **YouTube:** [@realshadowl4d2](https://youtube.com/@realshadowl4d2)
-
-</details>
+2. **Archivo de configuración (`autoexec.cfg`)**
+   - Copia `autoexec.cfg` en la carpeta:
+     ```text
+     left4dead2/cfg/autoexec.cfg
+     ```
+   - El archivo se ejecutará automáticamente al iniciar Left 4 Dead 2 (también puedes cargarlo manualmente desde la consola con `exec autoexec.cfg`).
